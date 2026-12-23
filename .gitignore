@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+venv/
+style_profile.json
+samples/*.md
+samples/*.txt
+!samples/README.md
